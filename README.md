@@ -21,7 +21,10 @@ A company purchased corporate learning licenses, but it was unclear whether empl
 - 133 purchased licenses
 - 93.2% activated accounts
 - 72.9% users solved tasks
-- 10.5% users reached testing stage
+- 10.5% users used tests
+
+## Dashboard Preview
+![Dashboard Overview](dashboard/final_dashboard/user_behavior_analysis.pdf)
 
 ## Analysis Performed
 - User activation analysis
@@ -44,7 +47,7 @@ A company purchased corporate learning licenses, but it was unclear whether empl
 - Add more advanced tasks for highly engaged users
 - Provide support for low-engagement users
 
-## Files
-- `/sql` → SQL queries
-- `/dashboard` → Dashboard screenshots
-- `/docs` → Detailed project documentation in Russian
+## Project Structure
+- `sql/` — SQL queries grouped by analysis blocks
+- `dashboard/` — Metabase dashboard screenshots
+- `docs/` — detailed project documentation in Russian and project overview
